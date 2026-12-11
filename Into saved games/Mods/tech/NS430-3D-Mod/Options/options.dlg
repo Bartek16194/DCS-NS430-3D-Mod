@@ -1,35 +1,77 @@
-local staticOptionsTitleSkin = {
-    ["params"] = {
-        ["name"] = "staticOptionsTitleSkin",
-    },
-}
-
-local CheckBoxSkin = {
-    ["params"] = {
-        ["name"] = "checkBoxSkin_options",
-    },
-}
+-- NS430 cockpit toggles and position selectors.
 
 dialog = {
     ["children"] = {
         ["containerPlugin"] = {
             ["children"] = {
-                ["MainTitleLabel"] = {
+                ["A-10ACheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 383,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 41,
+                            ["y"] = 100,
                         },
                         ["enabled"] = true,
-                        ["text"] = "NS430 3D Mod",
+                        ["state"] = false,
+                        ["tabOrder"] = 0,
+                        ["text"] = "A-10A",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = staticOptionsTitleSkin,
-                    ["type"] = "Static",
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["A-4E-CCheckbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 127,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 1,
+                        ["text"] = "A-4E-C (Mod)",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["AJS37Checkbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 154,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 2,
+                        ["text"] = "AJS37",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
                 },
                 ["ApplyLabelLabel"] = {
                     ["params"] = {
@@ -45,792 +87,1789 @@ dialog = {
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = staticOptionsTitleSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsTitleSkin",
+                        },
+                    },
                     ["type"] = "Static",
                 },
-                ["A-10ACheckbox"] = {
+                ["Bf-109K-4Checkbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 57,
-                            ["y"] = 100,
-                        },
-                        ["enabled"] = true,
-                        ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "A-10A",
-                        ["tooltip"] = "",
-                        ["visible"] = true,
-                        ["zindex"] = 0,
-                    },
-                    ["skin"] = CheckBoxSkin,
-                    ["type"] = "CheckBox",
-                },
-                ["A-4E-CCheckbox"] = {
-                    ["params"] = {
-                        ["bounds"] = {
-                            ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 57,
-                            ["y"] = 127,
-                        },
-                        ["enabled"] = true,
-                        ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "A-4E-C (Mod)",
-                        ["tooltip"] = "",
-                        ["visible"] = true,
-                        ["zindex"] = 0,
-                    },
-                    ["skin"] = CheckBoxSkin,
-                    ["type"] = "CheckBox",
-                },
-                ["AH-64D_BLK_IICheckbox"] = {
-                    ["params"] = {
-                        ["bounds"] = {
-                            ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 57,
-                            ["y"] = 154,
-                        },
-                        ["enabled"] = false,
-                        ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "AH-64D BLK II",
-                        ["tooltip"] = "",
-                        ["visible"] = true,
-                        ["zindex"] = 0,
-                    },
-                    ["skin"] = CheckBoxSkin,
-                    ["type"] = "CheckBox",
-                },
-                ["AJS37Checkbox"] = {
-                    ["params"] = {
-                        ["bounds"] = {
-                            ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
                             ["y"] = 181,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "AJS 37 Viggen",
+                        ["tabOrder"] = 3,
+                        ["text"] = "Bf 109 K-4",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["F-100DCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
                             ["y"] = 208,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 4,
                         ["text"] = "F-100D",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["F-104GCheckbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 235,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 5,
+                        ["text"] = "F-104G",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["F-14A-135-GR-EarlyCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 235,
+                            ["y"] = 289,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 7,
                         ["text"] = "F-14A",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
-                    ["type"] = "CheckBox",
-                },
-                ["F-14A-95-GRCheckbox"] = {
-                    ["params"] = {
-                        ["bounds"] = {
-                            ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 57,
-                            ["y"] = 262,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
                         },
-                        ["enabled"] = true,
-                        ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "F-14A Export",
-                        ["tooltip"] = "",
-                        ["visible"] = true,
-                        ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
                     ["type"] = "CheckBox",
                 },
                 ["F-14A-135-GRCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 289,
+                            ["y"] = 262,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 6,
                         ["text"] = "F-14A Late",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["F-14A-95-GRCheckbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 316,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 8,
+                        ["text"] = "F-14A Export",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["F-14BCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 316,
+                            ["y"] = 343,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 9,
                         ["text"] = "F-14B",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["F-14BUCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 57,
-                            ["y"] = 343,
-                        },
-                        ["enabled"] = true,
-                        ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "F-14B(U)",
-                        ["tooltip"] = "",
-                        ["visible"] = true,
-                        ["zindex"] = 0,
-                    },
-                    ["skin"] = CheckBoxSkin,
-                    ["type"] = "CheckBox",
-                },
-                ["F-4E-45MCCheckbox"] = {
-                    ["params"] = {
-                        ["bounds"] = {
-                            ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
                             ["y"] = 370,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "F-4E",
+                        ["tabOrder"] = 10,
+                        ["text"] = "F-14B(U)",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["F-15CCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
                             ["y"] = 397,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 11,
                         ["text"] = "F-15C",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
-                ["F-5E-3_FCCheckbox"] = {
+                ["F-4E-45MCCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
                             ["y"] = 424,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "F-5E (Flaming Cliffs)",
+                        ["tabOrder"] = 12,
+                        ["text"] = "F-4E",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["F-5E-3Checkbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
                             ["y"] = 451,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 13,
                         ["text"] = "F-5E",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["F-5E-3_FCCheckbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 478,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 14,
+                        ["text"] = "F-5E (Flaming Cliffs)",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["F-86F SabreCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 478,
+                            ["y"] = 505,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "F-86F Sabre",
+                        ["tabOrder"] = 15,
+                        ["text"] = "F-86F",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["F-86F_FCCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 505,
+                            ["y"] = 532,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 16,
                         ["text"] = "F-86F (Flaming Cliffs)",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["F4U-1DCheckbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 559,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 17,
+                        ["text"] = "F4U-1D",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["F4U-1D_CWCheckbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 586,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 18,
+                        ["text"] = "F4U-1D (Clipped Wings)",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["FW-190A8Checkbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 613,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 19,
+                        ["text"] = "Fw 190 A-8",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["FW-190D9Checkbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 640,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 20,
+                        ["text"] = "Fw 190 D-9",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["I-16Checkbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 57,
+                            ["y"] = 667,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 21,
+                        ["text"] = "I-16",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["J-11ACheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 532,
+                            ["y"] = 694,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 22,
                         ["text"] = "J-11A",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["L-39CCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 559,
+                            ["y"] = 721,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 23,
                         ["text"] = "L-39C (requires NS430 for L-39)",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["L-39ZACheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 586,
+                            ["y"] = 748,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 24,
                         ["text"] = "L-39ZA",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
+                },
+                ["MainTitleLabel"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 383,
+                            ["x"] = 57,
+                            ["y"] = 41,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "NS430 3D Mod",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsTitleSkin",
+                        },
+                    },
+                    ["type"] = "Static",
                 },
                 ["Mi-24PCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 613,
+                            ["y"] = 775,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 25,
                         ["text"] = "Mi-24P",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["Mi-8MTCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
+                            ["w"] = 410,
                             ["x"] = 57,
-                            ["y"] = 640,
+                            ["y"] = 802,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 26,
                         ["text"] = "Mi-8MT (requires NS430 for Mi-8MTV2)",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["MiG-15bisCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
+                            ["w"] = 410,
+                            ["x"] = 482,
                             ["y"] = 100,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 27,
                         ["text"] = "MiG-15bis",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["MiG-15bis_FCCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
+                            ["w"] = 410,
+                            ["x"] = 482,
                             ["y"] = 127,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 28,
                         ["text"] = "MiG-15bis (Flaming Cliffs)",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["MiG-19PCheckbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 154,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 29,
+                        ["text"] = "MiG-19P",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["MiG-21BisCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 154,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 181,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 30,
                         ["text"] = "MiG-21Bis",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["MiG-29ACheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 181,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 208,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 31,
                         ["text"] = "MiG-29A (Flaming Cliffs)",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["MiG-29GCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 208,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 235,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 32,
                         ["text"] = "MiG-29G (Flaming Cliffs)",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["MiG-29SCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 235,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 262,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 33,
                         ["text"] = "MiG-29S (Flaming Cliffs)",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["Mirage-F1BECheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 262,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 289,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 34,
                         ["text"] = "Mirage F1BE",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["Mirage-F1CECheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 289,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 316,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 35,
                         ["text"] = "Mirage F1CE",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["Mirage-F1EECheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 316,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 343,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 36,
                         ["text"] = "Mirage F1EE",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
-                ["P-51DCheckbox"] = {
+                ["MosquitoFBMkVICheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 343,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 370,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "P-51D",
+                        ["tabOrder"] = 37,
+                        ["text"] = "Mosquito FB Mk VI",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["P-47D-30Checkbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 397,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 38,
+                        ["text"] = "P-47D-30",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["P-47D-30bl1Checkbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 424,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 39,
+                        ["text"] = "P-47D-30 (Early)",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["P-47D-40Checkbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 451,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 40,
+                        ["text"] = "P-47D-40",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["P-51D-30-NACheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 370,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 505,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 42,
                         ["text"] = "P-51D-30-NA",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
-                ["SK-60Checkbox"] = {
+                ["P-51DCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 397,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 478,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
-                        ["text"] = "SK-60 (Mod, enable only for version pre2.0)",
+                        ["tabOrder"] = 41,
+                        ["text"] = "P-51D",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
+                },
+                ["PositionPresetsNote"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 800,
+                            ["x"] = 57,
+                            ["y"] = 874,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "Positions apply when you enter the cockpit again.",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["PositionPresetsTitle"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 800,
+                            ["x"] = 57,
+                            ["y"] = 849,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "Cockpit position presets",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
                 },
                 ["SU22Checkbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 424,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 532,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 43,
                         ["text"] = "Su-22 (Mod)",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["SpitfireLFMkIXCWCheckbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 586,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 45,
+                        ["text"] = "Spitfire LF Mk IX (Clipped Wings)",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
+                    ["type"] = "CheckBox",
+                },
+                ["SpitfireLFMkIXCheckbox"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 559,
+                        },
+                        ["enabled"] = true,
+                        ["state"] = false,
+                        ["tabOrder"] = 44,
+                        ["text"] = "Spitfire LF Mk IX",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["Su-25Checkbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 451,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 613,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 46,
                         ["text"] = "Su-25",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["Su-25TCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 478,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 640,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 47,
                         ["text"] = "Su-25T",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["Su-27Checkbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 505,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 667,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 48,
                         ["text"] = "Su-27",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["Su-33Checkbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 532,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 694,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 49,
                         ["text"] = "Su-33",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["TF-51DCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 559,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 721,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 50,
                         ["text"] = "TF-51D",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["UH-1HCheckbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 586,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 748,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 51,
                         ["text"] = "UH-1H",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
                 },
                 ["Yak-52Checkbox"] = {
                     ["params"] = {
                         ["bounds"] = {
                             ["h"] = 18,
-                            ["w"] = 350,
-                            ["x"] = 450,
-                            ["y"] = 613,
+                            ["w"] = 410,
+                            ["x"] = 482,
+                            ["y"] = 775,
                         },
                         ["enabled"] = true,
                         ["state"] = false,
-                        ["tabOrder"] = 0,
+                        ["tabOrder"] = 52,
                         ["text"] = "Yak-52",
                         ["tooltip"] = "",
                         ["visible"] = true,
                         ["zindex"] = 0,
                     },
-                    ["skin"] = CheckBoxSkin,
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "checkBoxSkin_options",
+                        },
+                    },
                     ["type"] = "CheckBox",
+                },
+                ["position_A10AComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 1188,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 64,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_A10ALabel"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 1169,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "A-10A",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_F104GComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1240,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 65,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_F104GLabel"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1221,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "F-104G",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_F5EComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 980,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 56,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_F5ELabel"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 961,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "F-5E / Flaming Cliffs",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_F86FComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 980,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 55,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_F86FLabel"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 961,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "F-86F / Flaming Cliffs",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_FW190A8ComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1136,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 61,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_FW190A8Label"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1117,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "Fw 190 A-8",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_FW190D9ComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 1136,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 62,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_FW190D9Label"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 1117,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "Fw 190 D-9",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_Mi24PComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 928,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 54,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_Mi24PLabel"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 909,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "Mi-24P",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_MiG15ComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1032,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 57,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_MiG15Label"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1013,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "MiG-15bis / Flaming Cliffs",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_MiG19ComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1188,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 63,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_MiG19Label"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1169,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "MiG-19P",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_MiG21ComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1084,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 59,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_MiG21Label"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 1065,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "MiG-21bis",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_MirageF1EEComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 1032,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 58,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_MirageF1EELabel"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 1013,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "Mirage F1BE / CE / EE",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_UH1HComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 928,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 53,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_UH1HLabel"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 57,
+                            ["y"] = 909,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "UH-1H",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
+                },
+                ["position_Yak52ComboList"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 25,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 1084,
+                        },
+                        ["enabled"] = true,
+                        ["tabOrder"] = 60,
+                        ["text"] = "",
+                        ["tooltip"] = "Choose a cockpit placement. Re-enter the cockpit after changing this option.",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "comboListSkin_options",
+                        },
+                    },
+                    ["type"] = "ComboList",
+                },
+                ["position_Yak52Label"] = {
+                    ["params"] = {
+                        ["bounds"] = {
+                            ["h"] = 18,
+                            ["w"] = 390,
+                            ["x"] = 482,
+                            ["y"] = 1065,
+                        },
+                        ["enabled"] = true,
+                        ["text"] = "Yak-52",
+                        ["tooltip"] = "",
+                        ["visible"] = true,
+                        ["zindex"] = 0,
+                    },
+                    ["skin"] = {
+                        ["params"] = {
+                            ["name"] = "staticOptionsCaptionSkin",
+                        },
+                    },
+                    ["type"] = "Static",
                 },
             },
             ["params"] = {
                 ["bounds"] = {
-                    ["h"] = 675,
+                    ["h"] = 1293,
                     ["w"] = 974,
                     ["x"] = 0,
                     ["y"] = 0,
@@ -861,8 +1900,7 @@ dialog = {
         ["draggable"] = true,
         ["enabled"] = true,
         ["hasCursor"] = true,
-        ["layout"] = {
-        },
+        ["layout"] = {},
         ["lockFlow"] = false,
         ["modal"] = false,
         ["offscreen"] = false,
