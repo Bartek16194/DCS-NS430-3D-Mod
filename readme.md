@@ -100,11 +100,16 @@ Open **Options → Special → NS430 3D**. This is separate from the official NS
 | A-10A | Above left leg (default) | Above right leg |
 | F-104G | Above right leg (default) | Above left leg |
 
+## Changelog
+
+### 1.1.1
+
+* Fixed compatibility with DCS 2.9.34.31370.
+
 ## Notes
 
 * **Integrity Check (IC):** Passed
 * **VR and desktop 3D support:** Yes
-* The desktop screen refresh component was built for **DCS 2.9.33.31054.1** and checks compatibility with the installed NS430 binaries. If screen refresh is unavailable, check `Saved Games\DCS\Logs\dcs.log` (or the corresponding DCS.openbeta folder).
 * Reinstall the main-game part of the mod after a DCS update or repair.
 * The mod does not modify the functionality or content of the NS430 itself.
 * Compatibility with other mods or future DCS versions is not guaranteed.
